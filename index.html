@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9-25 Participation</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        //single line
+        /* Multi
+           line */
+        let petName = "Chuck";
+        console.log("Pet name: " + petName);
+        console.log(`Pet name:       ${petName}`);
+
+        let nameOutput = `Pet name:     ${petName}`;
+
+        let feePerPet = 50;
+        let numberOfPets = 3;
+        let totalFee = feePerPet * numberOfPets;
+        console.log(totalFee);
+
+        if (true) {
+            // true case
+        }
+        else if (false) {
+            // else-if case 
+        }
+        else {
+            // else case
+        }
+
+        let pets = ["chuck", "barney", "dog"];
+        for (let i = 0; i < pets.length; i++) {
+            console.log("Pet: " + pets[i])
+        }
+
+        for (pet of pets) {
+            console.log("Pet name: " + pet)
+        }
+
+        function calcFee(numPets) {
+            return numPets * feePerPet;
+        }
+        console.log(calcFee(pets.length))
+
+        // let userInput = prompt("Input some value.");
+        // console.log(userInput);
+
+        let mysteryNumber = Math.floor((Math.random() % 10) + 1);
+        let userNumber = prompt("Enter your number guess");
+        if (userNumber == mysteryNumber) {
+            console.log("Correct")
+        }
+        else {
+            console.log("wrong")
+        }
+    </script>
+
+
+</head>
+<body>
+    
+
+</body>
+</html>
